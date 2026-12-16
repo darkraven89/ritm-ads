@@ -1,0 +1,33 @@
+{
+  "adsEnabled": true,
+  "store": "https://cafebazaar.ir/app/com.ritm.habits",
+  "notice": {
+    "id": 1,
+    "active": true,
+    "icon": "🧪",
+    "text": "اطلاعیه‌ی آزمایشی: سیستم پیام از راه دور ریتم فعاله.",
+    "url": ""
+  },
+  "latest": {
+    "code": 2,
+    "name": "2.0",
+    "text": "امکانات جدید اضافه شد.",
+    "url": "https://cafebazaar.ir/app/com.ritm.habits"
+  },
+  "ads": [
+    {
+      "id": "test-banner-1",
+      "active": true,
+      "slot": "all",
+      "title": "تبلیغ آزمایشی ریتم",
+      "text": "این یک تبلیغ نمونه است. روی دکمه بزن تا لینک باز شود.",
+      "image": "https://raw.githubusercontent.com/darkraven89/ritm-ads/main/banner.jpg",
+      "url": "https://github.com/darkraven89/ritm-ads",
+      "cta": "مشاهده",
+      "label": "تبلیغ",
+      "weight": 1,
+      "hideHours": 1,
+      "closable": true
+    }
+  ]
+}
